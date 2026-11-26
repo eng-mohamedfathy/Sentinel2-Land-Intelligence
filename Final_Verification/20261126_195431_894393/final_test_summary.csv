@@ -1,0 +1,4 @@
+dataset,model,images,correct,incorrect,accuracy,macro_f1,median_inference_ms
+Egyptian_RGB,E1,20,20,0,1.0,1.0,74.71850000001723
+EuroSAT_RGB,U1,30,30,0,1.0,1.0,73.1200499994884
+EuroSAT_Multispectral,U3,30,30,0,1.0,1.0,75.60760000160371

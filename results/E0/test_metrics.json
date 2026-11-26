@@ -1,0 +1,20 @@
+{
+  "experiment": "E0",
+  "dataset": "Egyptian Sentinel-2 RGB",
+  "architecture": "Majority class",
+  "initialization": "Train class frequencies",
+  "weight_provenance": "computed_in_current_run",
+  "input_channels": 0,
+  "classes": 4,
+  "imbalance": "none",
+  "test_samples": 1145,
+  "training_seconds": null,
+  "inference_median_ms": null,
+  "checkpoint_mib": null,
+  "test_accuracy": 0.7799126637554585,
+  "balanced_accuracy": 0.25,
+  "macro_precision": 0.19497816593886463,
+  "macro_recall": 0.25,
+  "macro_f1": 0.2190873405299313,
+  "weighted_f1": 0.6834759653911918
+}

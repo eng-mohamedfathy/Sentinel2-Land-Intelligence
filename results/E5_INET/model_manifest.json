@@ -1,0 +1,83 @@
+{
+  "architecture": "resnet50",
+  "dataset": "Egyptian Sentinel-2 RGB",
+  "image_size": 224,
+  "input_channels": 3,
+  "class_names": [
+    "AgriculturalLand",
+    "BuiltUp",
+    "Desert",
+    "WaterBodies"
+  ],
+  "class_to_idx": {
+    "AgriculturalLand": 0,
+    "BuiltUp": 1,
+    "Desert": 2,
+    "WaterBodies": 3
+  },
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "training_config": {
+    "architecture": "resnet50",
+    "dataset": "Egyptian Sentinel-2 RGB",
+    "treatment": "weighted",
+    "parent": null,
+    "epochs": 15,
+    "patience": 5,
+    "lr": 0.0001,
+    "seed": 42,
+    "loader_seed": 42,
+    "selection": "macro_f1",
+    "file": "egypt_resnet50_imagenet_weighted.pth",
+    "monitor_gradients": false,
+    "use_amp": true,
+    "use_scheduler": true,
+    "weight_decay": 0.0001,
+    "frozen_eval": true,
+    "experiment": "E5_INET",
+    "image_size": 224,
+    "batch_size": 32,
+    "initialization": "ImageNet"
+  },
+  "initialization": "ImageNet",
+  "validation_metrics": {
+    "loss": 0.016833439557868875,
+    "accuracy": 0.9965782720273738,
+    "macro_f1": 0.9931188762737677
+  },
+  "parent_sha256": null,
+  "split_id": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae",
+  "best_epoch": 6,
+  "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/E5_INET/egypt_resnet50_imagenet_weighted.pth",
+  "sha256": "47dacf9523bde1973ffb38c63f8bcb1e6f8c2722f66b074aed32927d9eb77409",
+  "size_bytes": 94389545,
+  "provenance": "trained_in_current_run",
+  "test_metrics": {
+    "experiment": "E5_INET",
+    "dataset": "Egyptian Sentinel-2 RGB",
+    "architecture": "resnet50",
+    "initialization": "ImageNet",
+    "weight_provenance": "trained_in_current_run",
+    "input_channels": 3,
+    "classes": 4,
+    "imbalance": "weighted",
+    "test_samples": 1145,
+    "training_seconds": 255.53781746000004,
+    "inference_median_ms": 6.196818500484369,
+    "checkpoint_mib": 90.01688480377197,
+    "test_accuracy": 0.994759825327511,
+    "balanced_accuracy": 0.994713512504666,
+    "macro_precision": 0.9789380530973452,
+    "macro_recall": 0.994713512504666,
+    "macro_f1": 0.98657984302242,
+    "weighted_f1": 0.9948068755182868
+  }
+}

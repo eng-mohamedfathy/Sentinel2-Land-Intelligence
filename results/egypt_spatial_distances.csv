@@ -1,0 +1,7 @@
+assignment,left,right,minimum_km,median_nearest_from_left_km
+split,train,validation,3.6203860125682956,19.580234932196294
+split,train,test,3.6203860125682956,19.93268672306872
+split,validation,test,3.6203860125682956,20.359288512538814
+optimized_split,train,validation,1.2856126010587172,78.21047500175408
+optimized_split,train,test,1.2055016853579663,110.84490028140367
+optimized_split,validation,test,1.28,71.963377989966

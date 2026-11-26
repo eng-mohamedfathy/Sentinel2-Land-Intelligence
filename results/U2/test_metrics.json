@@ -1,0 +1,20 @@
+{
+  "experiment": "U2",
+  "dataset": "EuroSAT RGB",
+  "architecture": "efficientnet_b0",
+  "initialization": "ImageNet",
+  "weight_provenance": "current_run_reloaded",
+  "input_channels": 3,
+  "classes": 10,
+  "imbalance": "standard",
+  "test_samples": 4050,
+  "training_seconds": 968.7323824219998,
+  "inference_median_ms": 7.616531999929066,
+  "checkpoint_mib": 15.623644828796387,
+  "test_accuracy": 0.9693827160493828,
+  "balanced_accuracy": 0.9690444444444445,
+  "macro_precision": 0.968105664093374,
+  "macro_recall": 0.9690444444444445,
+  "macro_f1": 0.9684534246620661,
+  "weighted_f1": 0.9693453581092492
+}

@@ -1,0 +1,1452 @@
+{
+  "run": "v2_001",
+  "metrics": [
+    {
+      "experiment": "U1",
+      "test_samples": 4050,
+      "test_accuracy": 0.982222,
+      "balanced_accuracy": 0.981356,
+      "macro_precision": 0.982008,
+      "macro_recall": 0.981356,
+      "macro_f1": 0.981629,
+      "checkpoint_mib": 90.061316,
+      "training_seconds": 1460.842497,
+      "inference_median_ms": 8.53382
+    },
+    {
+      "experiment": "U2",
+      "test_samples": 4050,
+      "test_accuracy": 0.969383,
+      "balanced_accuracy": 0.969044,
+      "macro_precision": 0.968106,
+      "macro_recall": 0.969044,
+      "macro_f1": 0.968453,
+      "checkpoint_mib": 15.623645,
+      "training_seconds": 968.732382,
+      "inference_median_ms": 7.616532
+    },
+    {
+      "experiment": "U3",
+      "test_samples": 4050,
+      "test_accuracy": 0.988395,
+      "balanced_accuracy": 0.987667,
+      "macro_precision": 0.9883,
+      "macro_recall": 0.987667,
+      "macro_f1": 0.98797,
+      "checkpoint_mib": 90.263789,
+      "training_seconds": 4405.256489,
+      "inference_median_ms": 6.216058
+    },
+    {
+      "experiment": "E0",
+      "test_samples": 1145,
+      "test_accuracy": 0.779913,
+      "balanced_accuracy": 0.25,
+      "macro_precision": 0.194978,
+      "macro_recall": 0.25,
+      "macro_f1": 0.219087,
+      "checkpoint_mib": null,
+      "training_seconds": null,
+      "inference_median_ms": null
+    },
+    {
+      "experiment": "E1",
+      "test_samples": 1145,
+      "test_accuracy": 0.99738,
+      "balanced_accuracy": 0.99375,
+      "macro_precision": 0.993243,
+      "macro_recall": 0.99375,
+      "macro_f1": 0.993411,
+      "checkpoint_mib": 90.014941,
+      "training_seconds": 344.074488,
+      "inference_median_ms": 6.159355
+    },
+    {
+      "experiment": "E2",
+      "test_samples": 1145,
+      "test_accuracy": 0.995633,
+      "balanced_accuracy": 0.994993,
+      "macro_precision": 0.974012,
+      "macro_recall": 0.994993,
+      "macro_f1": 0.984054,
+      "checkpoint_mib": 90.016152,
+      "training_seconds": 161.656678,
+      "inference_median_ms": 6.332384
+    },
+    {
+      "experiment": "E3",
+      "test_samples": 1145,
+      "test_accuracy": 0.996507,
+      "balanced_accuracy": 0.993239,
+      "macro_precision": 0.991081,
+      "macro_recall": 0.993239,
+      "macro_f1": 0.992135,
+      "checkpoint_mib": 15.589854,
+      "training_seconds": 310.018347,
+      "inference_median_ms": 8.571909
+    },
+    {
+      "experiment": "E4",
+      "test_samples": 1145,
+      "test_accuracy": 0.987773,
+      "balanced_accuracy": 0.988404,
+      "macro_precision": 0.937305,
+      "macro_recall": 0.988404,
+      "macro_f1": 0.96073,
+      "checkpoint_mib": 15.591348,
+      "training_seconds": 120.29962,
+      "inference_median_ms": 8.434133
+    },
+    {
+      "experiment": "E5_INET",
+      "test_samples": 1145,
+      "test_accuracy": 0.99476,
+      "balanced_accuracy": 0.994714,
+      "macro_precision": 0.978938,
+      "macro_recall": 0.994714,
+      "macro_f1": 0.98658,
+      "checkpoint_mib": 90.016885,
+      "training_seconds": 255.537817,
+      "inference_median_ms": 6.196819
+    },
+    {
+      "experiment": "E5_EURO",
+      "test_samples": 1145,
+      "test_accuracy": 0.990393,
+      "balanced_accuracy": 0.991279,
+      "macro_precision": 0.943635,
+      "macro_recall": 0.991279,
+      "macro_f1": 0.965334,
+      "checkpoint_mib": 90.015841,
+      "training_seconds": 170.694595,
+      "inference_median_ms": 8.295336
+    }
+  ],
+  "selection": [
+    {
+      "experiment": "E1",
+      "validation_macro_f1": 0.993961,
+      "validation_loss": 0.018174
+    },
+    {
+      "experiment": "E5_EURO",
+      "validation_macro_f1": 0.99386,
+      "validation_loss": 0.010943
+    },
+    {
+      "experiment": "E5_INET",
+      "validation_macro_f1": 0.993119,
+      "validation_loss": 0.016833
+    },
+    {
+      "experiment": "E2",
+      "validation_macro_f1": 0.987791,
+      "validation_loss": 0.012453
+    },
+    {
+      "experiment": "E3",
+      "validation_macro_f1": 0.984096,
+      "validation_loss": 0.01917
+    },
+    {
+      "experiment": "E4",
+      "validation_macro_f1": 0.98368,
+      "validation_loss": 0.054132
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison": "ResNet50 initialization",
+      "reference": "E1",
+      "variant": "E2",
+      "delta_test_macro_f1_pp": -0.935692,
+      "delta_AgriculturalLand_recall_pp": 0.0,
+      "delta_BuiltUp_recall_pp": 0.0,
+      "delta_WaterBodies_recall_pp": 0.833333
+    },
+    {
+      "comparison": "EfficientNet-B0 initialization",
+      "reference": "E3",
+      "variant": "E4",
+      "delta_test_macro_f1_pp": -3.140491,
+      "delta_AgriculturalLand_recall_pp": -0.925926,
+      "delta_BuiltUp_recall_pp": 0.0,
+      "delta_WaterBodies_recall_pp": 0.0
+    },
+    {
+      "comparison": "Weighted ResNet50 initialization",
+      "reference": "E5_INET",
+      "variant": "E5_EURO",
+      "delta_test_macro_f1_pp": -2.124587,
+      "delta_AgriculturalLand_recall_pp": -0.925926,
+      "delta_BuiltUp_recall_pp": 0.0,
+      "delta_WaterBodies_recall_pp": 0.0
+    },
+    {
+      "comparison": "ImageNet ResNet50 weighted loss",
+      "reference": "E1",
+      "variant": "E5_INET",
+      "delta_test_macro_f1_pp": -0.683094,
+      "delta_AgriculturalLand_recall_pp": 0.0,
+      "delta_BuiltUp_recall_pp": 0.0,
+      "delta_WaterBodies_recall_pp": 0.833333
+    },
+    {
+      "comparison": "EuroSAT ResNet50 weighted loss",
+      "reference": "E2",
+      "variant": "E5_EURO",
+      "delta_test_macro_f1_pp": -1.871988,
+      "delta_AgriculturalLand_recall_pp": -0.925926,
+      "delta_BuiltUp_recall_pp": 0.0,
+      "delta_WaterBodies_recall_pp": 0.0
+    }
+  ],
+  "per_class": {
+    "U1": [
+      {
+        "class": "AnnualCrop",
+        "precision": 0.975501,
+        "recall": 0.973333,
+        "f1-score": 0.974416,
+        "support": 450.0
+      },
+      {
+        "class": "Forest",
+        "precision": 0.993348,
+        "recall": 0.995556,
+        "f1-score": 0.994451,
+        "support": 450.0
+      },
+      {
+        "class": "HerbaceousVegetation",
+        "precision": 0.969298,
+        "recall": 0.982222,
+        "f1-score": 0.975717,
+        "support": 450.0
+      },
+      {
+        "class": "Highway",
+        "precision": 0.963636,
+        "recall": 0.989333,
+        "f1-score": 0.976316,
+        "support": 375.0
+      },
+      {
+        "class": "Industrial",
+        "precision": 0.981432,
+        "recall": 0.986667,
+        "f1-score": 0.984043,
+        "support": 375.0
+      },
+      {
+        "class": "Pasture",
+        "precision": 0.993127,
+        "recall": 0.963333,
+        "f1-score": 0.978003,
+        "support": 300.0
+      },
+      {
+        "class": "PermanentCrop",
+        "precision": 0.96496,
+        "recall": 0.954667,
+        "f1-score": 0.959786,
+        "support": 375.0
+      },
+      {
+        "class": "Residential",
+        "precision": 1.0,
+        "recall": 0.986667,
+        "f1-score": 0.993289,
+        "support": 450.0
+      },
+      {
+        "class": "River",
+        "precision": 0.97878,
+        "recall": 0.984,
+        "f1-score": 0.981383,
+        "support": 375.0
+      },
+      {
+        "class": "SeaLake",
+        "precision": 1.0,
+        "recall": 0.997778,
+        "f1-score": 0.998888,
+        "support": 450.0
+      }
+    ],
+    "U2": [
+      {
+        "class": "AnnualCrop",
+        "precision": 0.974299,
+        "recall": 0.926667,
+        "f1-score": 0.949886,
+        "support": 450.0
+      },
+      {
+        "class": "Forest",
+        "precision": 0.984513,
+        "recall": 0.988889,
+        "f1-score": 0.986696,
+        "support": 450.0
+      },
+      {
+        "class": "HerbaceousVegetation",
+        "precision": 0.949672,
+        "recall": 0.964444,
+        "f1-score": 0.957001,
+        "support": 450.0
+      },
+      {
+        "class": "Highway",
+        "precision": 0.948718,
+        "recall": 0.986667,
+        "f1-score": 0.96732,
+        "support": 375.0
+      },
+      {
+        "class": "Industrial",
+        "precision": 0.984127,
+        "recall": 0.992,
+        "f1-score": 0.988048,
+        "support": 375.0
+      },
+      {
+        "class": "Pasture",
+        "precision": 0.944444,
+        "recall": 0.963333,
+        "f1-score": 0.953795,
+        "support": 300.0
+      },
+      {
+        "class": "PermanentCrop",
+        "precision": 0.941176,
+        "recall": 0.938667,
+        "f1-score": 0.93992,
+        "support": 375.0
+      },
+      {
+        "class": "Residential",
+        "precision": 0.988864,
+        "recall": 0.986667,
+        "f1-score": 0.987764,
+        "support": 450.0
+      },
+      {
+        "class": "River",
+        "precision": 0.96748,
+        "recall": 0.952,
+        "f1-score": 0.959677,
+        "support": 375.0
+      },
+      {
+        "class": "SeaLake",
+        "precision": 0.997763,
+        "recall": 0.991111,
+        "f1-score": 0.994426,
+        "support": 450.0
+      }
+    ],
+    "U3": [
+      {
+        "class": "AnnualCrop",
+        "precision": 0.975824,
+        "recall": 0.986667,
+        "f1-score": 0.981215,
+        "support": 450.0
+      },
+      {
+        "class": "Forest",
+        "precision": 0.997768,
+        "recall": 0.993333,
+        "f1-score": 0.995546,
+        "support": 450.0
+      },
+      {
+        "class": "HerbaceousVegetation",
+        "precision": 0.975664,
+        "recall": 0.98,
+        "f1-score": 0.977827,
+        "support": 450.0
+      },
+      {
+        "class": "Highway",
+        "precision": 0.986737,
+        "recall": 0.992,
+        "f1-score": 0.989362,
+        "support": 375.0
+      },
+      {
+        "class": "Industrial",
+        "precision": 0.997312,
+        "recall": 0.989333,
+        "f1-score": 0.993307,
+        "support": 375.0
+      },
+      {
+        "class": "Pasture",
+        "precision": 0.983108,
+        "recall": 0.97,
+        "f1-score": 0.97651,
+        "support": 300.0
+      },
+      {
+        "class": "PermanentCrop",
+        "precision": 0.978552,
+        "recall": 0.973333,
+        "f1-score": 0.975936,
+        "support": 375.0
+      },
+      {
+        "class": "Residential",
+        "precision": 0.993377,
+        "recall": 1.0,
+        "f1-score": 0.996678,
+        "support": 450.0
+      },
+      {
+        "class": "River",
+        "precision": 0.994652,
+        "recall": 0.992,
+        "f1-score": 0.993324,
+        "support": 375.0
+      },
+      {
+        "class": "SeaLake",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 450.0
+      }
+    ],
+    "E0": [
+      {
+        "class": "AgriculturalLand",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 108.0
+      },
+      {
+        "class": "BuiltUp",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24.0
+      },
+      {
+        "class": "Desert",
+        "precision": 0.779913,
+        "recall": 1.0,
+        "f1-score": 0.876349,
+        "support": 893.0
+      },
+      {
+        "class": "WaterBodies",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 120.0
+      }
+    ],
+    "E1": [
+      {
+        "class": "AgriculturalLand",
+        "precision": 0.972973,
+        "recall": 1.0,
+        "f1-score": 0.986301,
+        "support": 108.0
+      },
+      {
+        "class": "BuiltUp",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      {
+        "class": "Desert",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 893.0
+      },
+      {
+        "class": "WaterBodies",
+        "precision": 1.0,
+        "recall": 0.975,
+        "f1-score": 0.987342,
+        "support": 120.0
+      }
+    ],
+    "E2": [
+      {
+        "class": "AgriculturalLand",
+        "precision": 0.972973,
+        "recall": 1.0,
+        "f1-score": 0.986301,
+        "support": 108.0
+      },
+      {
+        "class": "BuiltUp",
+        "precision": 0.923077,
+        "recall": 1.0,
+        "f1-score": 0.96,
+        "support": 24.0
+      },
+      {
+        "class": "Desert",
+        "precision": 1.0,
+        "recall": 0.996641,
+        "f1-score": 0.998317,
+        "support": 893.0
+      },
+      {
+        "class": "WaterBodies",
+        "precision": 1.0,
+        "recall": 0.983333,
+        "f1-score": 0.991597,
+        "support": 120.0
+      }
+    ],
+    "E3": [
+      {
+        "class": "AgriculturalLand",
+        "precision": 0.972727,
+        "recall": 0.990741,
+        "f1-score": 0.981651,
+        "support": 108.0
+      },
+      {
+        "class": "BuiltUp",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      {
+        "class": "Desert",
+        "precision": 1.0,
+        "recall": 0.99888,
+        "f1-score": 0.99944,
+        "support": 893.0
+      },
+      {
+        "class": "WaterBodies",
+        "precision": 0.991597,
+        "recall": 0.983333,
+        "f1-score": 0.987448,
+        "support": 120.0
+      }
+    ],
+    "E4": [
+      {
+        "class": "AgriculturalLand",
+        "precision": 0.946429,
+        "recall": 0.981481,
+        "f1-score": 0.963636,
+        "support": 108.0
+      },
+      {
+        "class": "BuiltUp",
+        "precision": 0.827586,
+        "recall": 1.0,
+        "f1-score": 0.90566,
+        "support": 24.0
+      },
+      {
+        "class": "Desert",
+        "precision": 1.0,
+        "recall": 0.988802,
+        "f1-score": 0.994369,
+        "support": 893.0
+      },
+      {
+        "class": "WaterBodies",
+        "precision": 0.975207,
+        "recall": 0.983333,
+        "f1-score": 0.979253,
+        "support": 120.0
+      }
+    ],
+    "E5_INET": [
+      {
+        "class": "AgriculturalLand",
+        "precision": 0.955752,
+        "recall": 1.0,
+        "f1-score": 0.977376,
+        "support": 108.0
+      },
+      {
+        "class": "BuiltUp",
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1-score": 0.979592,
+        "support": 24.0
+      },
+      {
+        "class": "Desert",
+        "precision": 1.0,
+        "recall": 0.995521,
+        "f1-score": 0.997755,
+        "support": 893.0
+      },
+      {
+        "class": "WaterBodies",
+        "precision": 1.0,
+        "recall": 0.983333,
+        "f1-score": 0.991597,
+        "support": 120.0
+      }
+    ],
+    "E5_EURO": [
+      {
+        "class": "AgriculturalLand",
+        "precision": 0.955357,
+        "recall": 0.990741,
+        "f1-score": 0.972727,
+        "support": 108.0
+      },
+      {
+        "class": "BuiltUp",
+        "precision": 0.827586,
+        "recall": 1.0,
+        "f1-score": 0.90566,
+        "support": 24.0
+      },
+      {
+        "class": "Desert",
+        "precision": 1.0,
+        "recall": 0.991041,
+        "f1-score": 0.995501,
+        "support": 893.0
+      },
+      {
+        "class": "WaterBodies",
+        "precision": 0.991597,
+        "recall": 0.983333,
+        "f1-score": 0.987448,
+        "support": 120.0
+      }
+    ]
+  },
+  "errors": {
+    "U1": [
+      {
+        "True class": "AnnualCrop",
+        "Predicted class": "PermanentCrop",
+        "Count": 10
+      },
+      {
+        "True class": "Pasture",
+        "Predicted class": "HerbaceousVegetation",
+        "Count": 7
+      },
+      {
+        "True class": "PermanentCrop",
+        "Predicted class": "AnnualCrop",
+        "Count": 6
+      },
+      {
+        "True class": "PermanentCrop",
+        "Predicted class": "HerbaceousVegetation",
+        "Count": 5
+      },
+      {
+        "True class": "River",
+        "Predicted class": "Highway",
+        "Count": 5
+      },
+      {
+        "True class": "Highway",
+        "Predicted class": "River",
+        "Count": 4
+      },
+      {
+        "True class": "Industrial",
+        "Predicted class": "Highway",
+        "Count": 4
+      },
+      {
+        "True class": "Residential",
+        "Predicted class": "Industrial",
+        "Count": 4
+      }
+    ],
+    "U2": [
+      {
+        "True class": "AnnualCrop",
+        "Predicted class": "PermanentCrop",
+        "Count": 15
+      },
+      {
+        "True class": "River",
+        "Predicted class": "Highway",
+        "Count": 13
+      },
+      {
+        "True class": "PermanentCrop",
+        "Predicted class": "HerbaceousVegetation",
+        "Count": 11
+      },
+      {
+        "True class": "AnnualCrop",
+        "Predicted class": "Pasture",
+        "Count": 8
+      },
+      {
+        "True class": "HerbaceousVegetation",
+        "Predicted class": "PermanentCrop",
+        "Count": 7
+      },
+      {
+        "True class": "HerbaceousVegetation",
+        "Predicted class": "Pasture",
+        "Count": 6
+      },
+      {
+        "True class": "Pasture",
+        "Predicted class": "Forest",
+        "Count": 6
+      },
+      {
+        "True class": "AnnualCrop",
+        "Predicted class": "HerbaceousVegetation",
+        "Count": 4
+      }
+    ],
+    "U3": [
+      {
+        "True class": "PermanentCrop",
+        "Predicted class": "AnnualCrop",
+        "Count": 5
+      },
+      {
+        "True class": "HerbaceousVegetation",
+        "Predicted class": "PermanentCrop",
+        "Count": 4
+      },
+      {
+        "True class": "Pasture",
+        "Predicted class": "HerbaceousVegetation",
+        "Count": 4
+      },
+      {
+        "True class": "PermanentCrop",
+        "Predicted class": "HerbaceousVegetation",
+        "Count": 4
+      },
+      {
+        "True class": "AnnualCrop",
+        "Predicted class": "PermanentCrop",
+        "Count": 3
+      },
+      {
+        "True class": "HerbaceousVegetation",
+        "Predicted class": "Pasture",
+        "Count": 3
+      },
+      {
+        "True class": "Industrial",
+        "Predicted class": "Residential",
+        "Count": 3
+      },
+      {
+        "True class": "Pasture",
+        "Predicted class": "AnnualCrop",
+        "Count": 3
+      }
+    ],
+    "E1": [
+      {
+        "True class": "WaterBodies",
+        "Predicted class": "AgriculturalLand",
+        "Count": 3
+      }
+    ],
+    "E2": [
+      {
+        "True class": "Desert",
+        "Predicted class": "BuiltUp",
+        "Count": 2
+      },
+      {
+        "True class": "WaterBodies",
+        "Predicted class": "AgriculturalLand",
+        "Count": 2
+      },
+      {
+        "True class": "Desert",
+        "Predicted class": "AgriculturalLand",
+        "Count": 1
+      }
+    ],
+    "E3": [
+      {
+        "True class": "WaterBodies",
+        "Predicted class": "AgriculturalLand",
+        "Count": 2
+      },
+      {
+        "True class": "AgriculturalLand",
+        "Predicted class": "WaterBodies",
+        "Count": 1
+      },
+      {
+        "True class": "Desert",
+        "Predicted class": "AgriculturalLand",
+        "Count": 1
+      }
+    ],
+    "E4": [
+      {
+        "True class": "Desert",
+        "Predicted class": "AgriculturalLand",
+        "Count": 4
+      },
+      {
+        "True class": "Desert",
+        "Predicted class": "BuiltUp",
+        "Count": 4
+      },
+      {
+        "True class": "Desert",
+        "Predicted class": "WaterBodies",
+        "Count": 2
+      },
+      {
+        "True class": "WaterBodies",
+        "Predicted class": "AgriculturalLand",
+        "Count": 2
+      },
+      {
+        "True class": "AgriculturalLand",
+        "Predicted class": "BuiltUp",
+        "Count": 1
+      },
+      {
+        "True class": "AgriculturalLand",
+        "Predicted class": "WaterBodies",
+        "Count": 1
+      }
+    ],
+    "E5_INET": [
+      {
+        "True class": "Desert",
+        "Predicted class": "AgriculturalLand",
+        "Count": 3
+      },
+      {
+        "True class": "WaterBodies",
+        "Predicted class": "AgriculturalLand",
+        "Count": 2
+      },
+      {
+        "True class": "Desert",
+        "Predicted class": "BuiltUp",
+        "Count": 1
+      }
+    ],
+    "E5_EURO": [
+      {
+        "True class": "Desert",
+        "Predicted class": "BuiltUp",
+        "Count": 5
+      },
+      {
+        "True class": "Desert",
+        "Predicted class": "AgriculturalLand",
+        "Count": 3
+      },
+      {
+        "True class": "WaterBodies",
+        "Predicted class": "AgriculturalLand",
+        "Count": 2
+      },
+      {
+        "True class": "AgriculturalLand",
+        "Predicted class": "WaterBodies",
+        "Count": 1
+      }
+    ]
+  },
+  "history": {
+    "U3": [
+      {
+        "epoch": 8,
+        "train_loss": 0.0456,
+        "val_loss": 0.0997,
+        "val_macro_f1": 0.9691
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0255,
+        "val_loss": 0.0622,
+        "val_macro_f1": 0.982
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.0191,
+        "val_loss": 0.0627,
+        "val_macro_f1": 0.985
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.0173,
+        "val_loss": 0.063,
+        "val_macro_f1": 0.9826
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.0185,
+        "val_loss": 0.0714,
+        "val_macro_f1": 0.9805
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.0095,
+        "val_loss": 0.0478,
+        "val_macro_f1": 0.9862
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.0079,
+        "val_loss": 0.0528,
+        "val_macro_f1": 0.9854
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.0066,
+        "val_loss": 0.0544,
+        "val_macro_f1": 0.987
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.0087,
+        "val_loss": 0.0502,
+        "val_macro_f1": 0.9858
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.0039,
+        "val_loss": 0.0527,
+        "val_macro_f1": 0.9867
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.0034,
+        "val_loss": 0.0499,
+        "val_macro_f1": 0.9873
+      }
+    ],
+    "E1": [
+      {
+        "epoch": 1,
+        "train_loss": 0.168,
+        "val_loss": 0.0291,
+        "val_macro_f1": 0.9817
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0161,
+        "val_loss": 0.0116,
+        "val_macro_f1": 0.9878
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0106,
+        "val_loss": 0.0153,
+        "val_macro_f1": 0.9838
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.006,
+        "val_loss": 0.0222,
+        "val_macro_f1": 0.9837
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0068,
+        "val_loss": 0.0218,
+        "val_macro_f1": 0.9919
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0025,
+        "val_loss": 0.0167,
+        "val_macro_f1": 0.9878
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0022,
+        "val_loss": 0.0177,
+        "val_macro_f1": 0.9919
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.0012,
+        "val_loss": 0.0198,
+        "val_macro_f1": 0.9919
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0006,
+        "val_loss": 0.0201,
+        "val_macro_f1": 0.9919
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.0006,
+        "val_loss": 0.0191,
+        "val_macro_f1": 0.9919
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.0008,
+        "val_loss": 0.0182,
+        "val_macro_f1": 0.994
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.0009,
+        "val_loss": 0.0179,
+        "val_macro_f1": 0.9919
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.0005,
+        "val_loss": 0.0158,
+        "val_macro_f1": 0.9918
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.001,
+        "val_loss": 0.0191,
+        "val_macro_f1": 0.9898
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.0007,
+        "val_loss": 0.0181,
+        "val_macro_f1": 0.9919
+      }
+    ],
+    "E2": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1343,
+        "val_loss": 0.0247,
+        "val_macro_f1": 0.9591
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0134,
+        "val_loss": 0.0125,
+        "val_macro_f1": 0.9878
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.008,
+        "val_loss": 0.014,
+        "val_macro_f1": 0.9878
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0109,
+        "val_loss": 0.0182,
+        "val_macro_f1": 0.9837
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0071,
+        "val_loss": 0.0344,
+        "val_macro_f1": 0.9837
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0034,
+        "val_loss": 0.0231,
+        "val_macro_f1": 0.9858
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0039,
+        "val_loss": 0.0298,
+        "val_macro_f1": 0.9816
+      }
+    ],
+    "E3": [
+      {
+        "epoch": 1,
+        "train_loss": 0.3329,
+        "val_loss": 0.0579,
+        "val_macro_f1": 0.9649
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0402,
+        "val_loss": 0.0378,
+        "val_macro_f1": 0.9661
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0236,
+        "val_loss": 0.0348,
+        "val_macro_f1": 0.9647
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0163,
+        "val_loss": 0.0513,
+        "val_macro_f1": 0.9507
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0159,
+        "val_loss": 0.0335,
+        "val_macro_f1": 0.9692
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0091,
+        "val_loss": 0.0416,
+        "val_macro_f1": 0.9497
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0107,
+        "val_loss": 0.0304,
+        "val_macro_f1": 0.9761
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.0072,
+        "val_loss": 0.0267,
+        "val_macro_f1": 0.9721
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0054,
+        "val_loss": 0.0367,
+        "val_macro_f1": 0.9603
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.0037,
+        "val_loss": 0.0277,
+        "val_macro_f1": 0.9771
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.0072,
+        "val_loss": 0.0192,
+        "val_macro_f1": 0.9841
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.0063,
+        "val_loss": 0.0267,
+        "val_macro_f1": 0.981
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.0032,
+        "val_loss": 0.036,
+        "val_macro_f1": 0.9639
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.0033,
+        "val_loss": 0.048,
+        "val_macro_f1": 0.9512
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.0026,
+        "val_loss": 0.0248,
+        "val_macro_f1": 0.983
+      }
+    ],
+    "E4": [
+      {
+        "epoch": 1,
+        "train_loss": 0.3184,
+        "val_loss": 0.0541,
+        "val_macro_f1": 0.9837
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0453,
+        "val_loss": 0.039,
+        "val_macro_f1": 0.9797
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0311,
+        "val_loss": 0.0284,
+        "val_macro_f1": 0.98
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0227,
+        "val_loss": 0.0229,
+        "val_macro_f1": 0.9739
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0208,
+        "val_loss": 0.0202,
+        "val_macro_f1": 0.979
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0177,
+        "val_loss": 0.0206,
+        "val_macro_f1": 0.9814
+      }
+    ],
+    "E5_INET": [
+      {
+        "epoch": 1,
+        "train_loss": 0.208,
+        "val_loss": 0.0574,
+        "val_macro_f1": 0.9691
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.026,
+        "val_loss": 0.0133,
+        "val_macro_f1": 0.9918
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0149,
+        "val_loss": 0.0167,
+        "val_macro_f1": 0.9918
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0063,
+        "val_loss": 0.0143,
+        "val_macro_f1": 0.9918
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0135,
+        "val_loss": 0.0238,
+        "val_macro_f1": 0.9884
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0057,
+        "val_loss": 0.0168,
+        "val_macro_f1": 0.9931
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0057,
+        "val_loss": 0.0191,
+        "val_macro_f1": 0.9911
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.0016,
+        "val_loss": 0.0253,
+        "val_macro_f1": 0.9911
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0014,
+        "val_loss": 0.0243,
+        "val_macro_f1": 0.987
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.0011,
+        "val_loss": 0.0211,
+        "val_macro_f1": 0.987
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.0011,
+        "val_loss": 0.0222,
+        "val_macro_f1": 0.9911
+      }
+    ],
+    "E5_EURO": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1481,
+        "val_loss": 0.0376,
+        "val_macro_f1": 0.9591
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0185,
+        "val_loss": 0.0109,
+        "val_macro_f1": 0.9939
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0129,
+        "val_loss": 0.0156,
+        "val_macro_f1": 0.9857
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0181,
+        "val_loss": 0.018,
+        "val_macro_f1": 0.9858
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0078,
+        "val_loss": 0.0316,
+        "val_macro_f1": 0.9837
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0037,
+        "val_loss": 0.0235,
+        "val_macro_f1": 0.9837
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0046,
+        "val_loss": 0.0266,
+        "val_macro_f1": 0.9837
+      }
+    ]
+  },
+  "splits": {
+    "EuroSAT": {
+      "train": {
+        "AnnualCrop": 2100,
+        "Forest": 2100,
+        "HerbaceousVegetation": 2100,
+        "Highway": 1750,
+        "Industrial": 1750,
+        "Pasture": 1400,
+        "PermanentCrop": 1750,
+        "Residential": 2100,
+        "River": 1750,
+        "SeaLake": 2100
+      },
+      "validation": {
+        "AnnualCrop": 450,
+        "Forest": 450,
+        "HerbaceousVegetation": 450,
+        "Highway": 375,
+        "Industrial": 375,
+        "Pasture": 300,
+        "PermanentCrop": 375,
+        "Residential": 450,
+        "River": 375,
+        "SeaLake": 450
+      },
+      "test": {
+        "AnnualCrop": 450,
+        "Forest": 450,
+        "HerbaceousVegetation": 450,
+        "Highway": 375,
+        "Industrial": 375,
+        "Pasture": 300,
+        "PermanentCrop": 375,
+        "Residential": 450,
+        "River": 375,
+        "SeaLake": 450
+      }
+    },
+    "Egyptian": {
+      "train": {
+        "AgriculturalLand": 604,
+        "BuiltUp": 287,
+        "Desert": 4176,
+        "WaterBodies": 436,
+        "total": 5503,
+        "scenes": 16
+      },
+      "validation": {
+        "AgriculturalLand": 176,
+        "BuiltUp": 36,
+        "Desert": 860,
+        "WaterBodies": 97,
+        "total": 1169,
+        "scenes": 3
+      },
+      "test": {
+        "AgriculturalLand": 108,
+        "BuiltUp": 24,
+        "Desert": 893,
+        "WaterBodies": 120,
+        "total": 1145,
+        "scenes": 4
+      }
+    }
+  },
+  "egypt_quality": [
+    {
+      "class": "AgriculturalLand",
+      "dominance_mean": 0.955,
+      "dominance_min": 0.9001,
+      "invalid_scl_mean": 0.0
+    },
+    {
+      "class": "BuiltUp",
+      "dominance_mean": 0.9708,
+      "dominance_min": 0.9001,
+      "invalid_scl_mean": 0.0
+    },
+    {
+      "class": "Desert",
+      "dominance_mean": 0.9998,
+      "dominance_min": 0.9802,
+      "invalid_scl_mean": 0.0
+    },
+    {
+      "class": "WaterBodies",
+      "dominance_mean": 0.9985,
+      "dominance_min": 0.9351,
+      "invalid_scl_mean": 0.0
+    }
+  ],
+  "egypt_exclusions": [
+    {
+      "reason": "Selected",
+      "Patches": 7817
+    },
+    {
+      "reason": "mixed_or_unsupported",
+      "Patches": 278
+    },
+    {
+      "reason": "bare_context_unresolved",
+      "Patches": 136
+    },
+    {
+      "reason": "Candidate class outside approved set",
+      "Patches": 86
+    },
+    {
+      "reason": "water_disagreement",
+      "Patches": 2
+    }
+  ],
+  "historic": [
+    {
+      "model": "ResNet50 RGB",
+      "accuracy": 0.979
+    },
+    {
+      "model": "EfficientNet-B0 RGB, two stages",
+      "accuracy": 0.9704
+    },
+    {
+      "model": "ResNet50, 13 bands",
+      "accuracy": 0.9874
+    },
+    {
+      "model": "EfficientNet-B0 RGB, one stage",
+      "accuracy": 0.9605
+    }
+  ]
+}

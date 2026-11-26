@@ -1,0 +1,39 @@
+{
+  "AgriculturalLand": {
+    "precision": 0.972972972972973,
+    "recall": 1.0,
+    "f1-score": 0.9863013698630136,
+    "support": 108.0
+  },
+  "BuiltUp": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 24.0
+  },
+  "Desert": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 893.0
+  },
+  "WaterBodies": {
+    "precision": 1.0,
+    "recall": 0.975,
+    "f1-score": 0.9873417721518988,
+    "support": 120.0
+  },
+  "accuracy": 0.9973799126637555,
+  "macro avg": {
+    "precision": 0.9932432432432432,
+    "recall": 0.99375,
+    "f1-score": 0.9934107855037281,
+    "support": 1145.0
+  },
+  "weighted avg": {
+    "precision": 0.9974507258350053,
+    "recall": 0.9973799126637555,
+    "f1-score": 0.9973812756361863,
+    "support": 1145.0
+  }
+}

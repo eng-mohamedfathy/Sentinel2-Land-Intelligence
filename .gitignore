@@ -1,0 +1,48 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Archives and backups
+*.zip
+*.rar
+*.7z
+Final_Backups/
+Website_Test_Images_0/
+Sentinel2_Website_V2/
+
+# Credentials and secrets
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Approved deployment checkpoints
+!models/E1/egypt_resnet50_imagenet.pth
+!models/U1/best_resnet50_eurosat.pth
+!models/U3/best_resnet50_eurosat_multispectral.pth

@@ -1,0 +1,20 @@
+{
+  "experiment": "E2",
+  "dataset": "Egyptian Sentinel-2 RGB",
+  "architecture": "resnet50",
+  "initialization": "EuroSAT U1",
+  "weight_provenance": "trained_in_current_run",
+  "input_channels": 3,
+  "classes": 4,
+  "imbalance": "standard",
+  "test_samples": 1145,
+  "training_seconds": 161.6566779650002,
+  "inference_median_ms": 6.332384000415914,
+  "checkpoint_mib": 90.01615238189697,
+  "test_accuracy": 0.9956331877729258,
+  "balanced_accuracy": 0.9949934677118328,
+  "macro_precision": 0.974012474012474,
+  "macro_recall": 0.9949934677118328,
+  "macro_f1": 0.9840538627577737,
+  "weighted_f1": 0.9956765246704191
+}

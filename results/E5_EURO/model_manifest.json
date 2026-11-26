@@ -1,0 +1,84 @@
+{
+  "architecture": "resnet50",
+  "dataset": "Egyptian Sentinel-2 RGB",
+  "image_size": 224,
+  "input_channels": 3,
+  "class_names": [
+    "AgriculturalLand",
+    "BuiltUp",
+    "Desert",
+    "WaterBodies"
+  ],
+  "class_to_idx": {
+    "AgriculturalLand": 0,
+    "BuiltUp": 1,
+    "Desert": 2,
+    "WaterBodies": 3
+  },
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "training_config": {
+    "architecture": "resnet50",
+    "dataset": "Egyptian Sentinel-2 RGB",
+    "treatment": "weighted",
+    "parent": "U1",
+    "epochs": 15,
+    "patience": 5,
+    "lr": 0.0001,
+    "seed": 42,
+    "loader_seed": 42,
+    "selection": "macro_f1",
+    "file": "egypt_resnet50_eurosat_weighted.pth",
+    "monitor_gradients": false,
+    "use_amp": true,
+    "use_scheduler": true,
+    "weight_decay": 0.0001,
+    "frozen_eval": true,
+    "experiment": "E5_EURO",
+    "image_size": 224,
+    "batch_size": 32,
+    "parent_sha256": "a4e48b440f5896f1ce97f4d5a0b2339bd8001173c1cf0931057ea1b0697ee4ec",
+    "initialization": "EuroSAT U1"
+  },
+  "initialization": "EuroSAT U1",
+  "validation_metrics": {
+    "loss": 0.01094275861030478,
+    "accuracy": 0.998289136013687,
+    "macro_f1": 0.993859551132734
+  },
+  "parent_sha256": "a4e48b440f5896f1ce97f4d5a0b2339bd8001173c1cf0931057ea1b0697ee4ec",
+  "split_id": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae",
+  "best_epoch": 2,
+  "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/E5_EURO/egypt_resnet50_eurosat_weighted.pth",
+  "sha256": "04597aecda72a6cecf1ef0cf2ea6d2339d1e044eb6797cb0d392d0a5957dfb4a",
+  "size_bytes": 94388451,
+  "provenance": "trained_in_current_run",
+  "test_metrics": {
+    "experiment": "E5_EURO",
+    "dataset": "Egyptian Sentinel-2 RGB",
+    "architecture": "resnet50",
+    "initialization": "EuroSAT U1",
+    "weight_provenance": "trained_in_current_run",
+    "input_channels": 3,
+    "classes": 4,
+    "imbalance": "weighted",
+    "test_samples": 1145,
+    "training_seconds": 170.6945953580007,
+    "inference_median_ms": 8.295336499941186,
+    "checkpoint_mib": 90.01584148406982,
+    "test_accuracy": 0.9903930131004367,
+    "balanced_accuracy": 0.9912788768611837,
+    "macro_precision": 0.9436349971022893,
+    "macro_recall": 0.9912788768611837,
+    "macro_f1": 0.9653339778150575,
+    "weighted_f1": 0.9906254328473716
+  }
+}

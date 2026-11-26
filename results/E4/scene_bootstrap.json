@@ -1,0 +1,9 @@
+{
+  "test_scenes": 4,
+  "used_draws": 684,
+  "total_draws": 1000,
+  "macro_f1_95_percent_interval": [
+    0.9071446948376529,
+    0.9924027657761946
+  ]
+}

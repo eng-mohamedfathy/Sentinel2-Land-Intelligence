@@ -1,0 +1,945 @@
+{
+  "run_id": "v2_001",
+  "seed": 42,
+  "runtime": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "rasterio": "1.5.2",
+    "device": "cuda",
+    "gpu": "Tesla T4"
+  },
+  "test_evaluation_enabled": true,
+  "models": {
+    "U1": {
+      "architecture": "resnet50",
+      "dataset": "EuroSAT RGB",
+      "image_size": 224,
+      "input_channels": 3,
+      "class_names": [
+        "AnnualCrop",
+        "Forest",
+        "HerbaceousVegetation",
+        "Highway",
+        "Industrial",
+        "Pasture",
+        "PermanentCrop",
+        "Residential",
+        "River",
+        "SeaLake"
+      ],
+      "class_to_idx": {
+        "AnnualCrop": 0,
+        "Forest": 1,
+        "HerbaceousVegetation": 2,
+        "Highway": 3,
+        "Industrial": 4,
+        "Pasture": 5,
+        "PermanentCrop": 6,
+        "Residential": 7,
+        "River": 8,
+        "SeaLake": 9
+      },
+      "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "training_config": {
+        "architecture": "resnet50",
+        "epochs": 15,
+        "patience": 4,
+        "lr": 0.0001,
+        "seed": 42,
+        "loader_seed": 42,
+        "file": "best_resnet50_eurosat.pth",
+        "dataset": "EuroSAT RGB",
+        "treatment": "standard",
+        "parent": null,
+        "use_amp": false,
+        "use_scheduler": false,
+        "selection": "loss",
+        "monitor_gradients": false,
+        "weight_decay": 0,
+        "frozen_eval": false,
+        "experiment": "U1",
+        "image_size": 224,
+        "batch_size": 32,
+        "initialization": "ImageNet"
+      },
+      "initialization": "ImageNet",
+      "validation_metrics": {
+        "loss": 0.058832183659168674,
+        "accuracy": 0.9804938271604938,
+        "macro_f1": 0.979634119003919
+      },
+      "parent_sha256": null,
+      "split_id": "a7e69abbca175e88ac74acf6674c87d2b3394b3882e9a7b7f7502719c0195bcc",
+      "best_epoch": 13,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/U1/best_resnet50_eurosat.pth",
+      "sha256": "a4e48b440f5896f1ce97f4d5a0b2339bd8001173c1cf0931057ea1b0697ee4ec",
+      "size_bytes": 94436135,
+      "provenance": "current_run_reloaded",
+      "test_metrics": {
+        "experiment": "U1",
+        "dataset": "EuroSAT RGB",
+        "architecture": "resnet50",
+        "initialization": "ImageNet",
+        "weight_provenance": "current_run_reloaded",
+        "input_channels": 3,
+        "classes": 10,
+        "imbalance": "standard",
+        "test_samples": 4050,
+        "training_seconds": 1460.842496645,
+        "inference_median_ms": 8.533820499906142,
+        "checkpoint_mib": 90.06131649017334,
+        "test_accuracy": 0.9822222222222222,
+        "balanced_accuracy": 0.9813555555555556,
+        "macro_precision": 0.9820082756226469,
+        "macro_recall": 0.9813555555555556,
+        "macro_f1": 0.9816290539347285,
+        "weighted_f1": 0.9822261041429153
+      }
+    },
+    "U2": {
+      "architecture": "efficientnet_b0",
+      "dataset": "EuroSAT RGB",
+      "image_size": 224,
+      "input_channels": 3,
+      "class_names": [
+        "AnnualCrop",
+        "Forest",
+        "HerbaceousVegetation",
+        "Highway",
+        "Industrial",
+        "Pasture",
+        "PermanentCrop",
+        "Residential",
+        "River",
+        "SeaLake"
+      ],
+      "class_to_idx": {
+        "AnnualCrop": 0,
+        "Forest": 1,
+        "HerbaceousVegetation": 2,
+        "Highway": 3,
+        "Industrial": 4,
+        "Pasture": 5,
+        "PermanentCrop": 6,
+        "Residential": 7,
+        "River": 8,
+        "SeaLake": 9
+      },
+      "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "training_config": {
+        "architecture": "efficientnet_b0",
+        "epochs": 15,
+        "patience": 6,
+        "lr": 0.0001,
+        "seed": 43,
+        "loader_seed": 42,
+        "file": "best_efficientnet_b0_eurosat_two_blocks.pth",
+        "dataset": "EuroSAT RGB",
+        "treatment": "standard",
+        "parent": null,
+        "use_amp": false,
+        "use_scheduler": false,
+        "selection": "loss",
+        "monitor_gradients": false,
+        "weight_decay": 0,
+        "frozen_eval": false,
+        "experiment": "U2",
+        "image_size": 224,
+        "batch_size": 32,
+        "initialization": "ImageNet"
+      },
+      "initialization": "ImageNet",
+      "validation_metrics": {
+        "loss": 0.08020848111054044,
+        "accuracy": 0.9706172839506173,
+        "macro_f1": 0.9693850991787449
+      },
+      "parent_sha256": null,
+      "split_id": "a7e69abbca175e88ac74acf6674c87d2b3394b3882e9a7b7f7502719c0195bcc",
+      "best_epoch": 15,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/U2/best_efficientnet_b0_eurosat_two_blocks.pth",
+      "sha256": "47d3a5917b7dd12333eeedf882f2b579289b20f076dfd88cd87e843bd5035919",
+      "size_bytes": 16382579,
+      "provenance": "current_run_reloaded",
+      "test_metrics": {
+        "experiment": "U2",
+        "dataset": "EuroSAT RGB",
+        "architecture": "efficientnet_b0",
+        "initialization": "ImageNet",
+        "weight_provenance": "current_run_reloaded",
+        "input_channels": 3,
+        "classes": 10,
+        "imbalance": "standard",
+        "test_samples": 4050,
+        "training_seconds": 968.7323824219998,
+        "inference_median_ms": 7.616531999929066,
+        "checkpoint_mib": 15.623644828796387,
+        "test_accuracy": 0.9693827160493828,
+        "balanced_accuracy": 0.9690444444444445,
+        "macro_precision": 0.968105664093374,
+        "macro_recall": 0.9690444444444445,
+        "macro_f1": 0.9684534246620661,
+        "weighted_f1": 0.9693453581092492
+      }
+    },
+    "U3": {
+      "architecture": "resnet50_multispectral",
+      "dataset": "EuroSAT Multispectral",
+      "image_size": 224,
+      "input_channels": 13,
+      "class_names": [
+        "AnnualCrop",
+        "Forest",
+        "HerbaceousVegetation",
+        "Highway",
+        "Industrial",
+        "Pasture",
+        "PermanentCrop",
+        "Residential",
+        "River",
+        "SeaLake"
+      ],
+      "class_to_idx": {
+        "AnnualCrop": 0,
+        "Forest": 1,
+        "HerbaceousVegetation": 2,
+        "Highway": 3,
+        "Industrial": 4,
+        "Pasture": 5,
+        "PermanentCrop": 6,
+        "Residential": 7,
+        "River": 8,
+        "SeaLake": 9
+      },
+      "normalization_mean": [
+        1355.1663141224371,
+        1118.4997188507564,
+        1042.5182192072793,
+        947.5842916950852,
+        1199.3508099268354,
+        2000.3326115683903,
+        2370.4346651269016,
+        2297.6891015754177,
+        729.8926913984996,
+        12.099754955150463,
+        1820.8258019438244,
+        1118.6848322921833,
+        2596.2525263516864
+      ],
+      "normalization_std": [
+        245.12084285947012,
+        333.4460401999496,
+        395.3289881034954,
+        594.8730277554226,
+        568.042879960177,
+        861.1387333296868,
+        1086.5858813384798,
+        1117.9311422763285,
+        402.5252994232239,
+        4.776122082298651,
+        1005.701334396006,
+        762.5166743080626,
+        1231.631500028748
+      ],
+      "band_order": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B8A"
+      ],
+      "training_config": {
+        "architecture": "resnet50_multispectral",
+        "epochs": 20,
+        "patience": 5,
+        "lr": 0.0003,
+        "seed": 42,
+        "loader_seed": 142,
+        "file": "best_resnet50_eurosat_multispectral.pth",
+        "dataset": "EuroSAT Multispectral",
+        "treatment": "standard",
+        "parent": null,
+        "use_amp": false,
+        "use_scheduler": true,
+        "selection": "loss",
+        "monitor_gradients": false,
+        "weight_decay": 0.0001,
+        "frozen_eval": true,
+        "experiment": "U3",
+        "image_size": 224,
+        "batch_size": 32,
+        "initialization": "ImageNet"
+      },
+      "initialization": "ImageNet",
+      "validation_metrics": {
+        "loss": 0.04780555907064865,
+        "accuracy": 0.9869135802469136,
+        "macro_f1": 0.9861568794780187
+      },
+      "parent_sha256": null,
+      "split_id": "a7e69abbca175e88ac74acf6674c87d2b3394b3882e9a7b7f7502719c0195bcc",
+      "best_epoch": 13,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/U3/best_resnet50_eurosat_multispectral.pth",
+      "sha256": "28cc93839465676c815c559bb4e9e187fe2d3887a3a926bfe8192760837c5ceb",
+      "size_bytes": 94648443,
+      "provenance": "trained_in_current_run",
+      "test_metrics": {
+        "experiment": "U3",
+        "dataset": "EuroSAT Multispectral",
+        "architecture": "resnet50_multispectral",
+        "initialization": "ImageNet",
+        "weight_provenance": "trained_in_current_run",
+        "input_channels": 13,
+        "classes": 10,
+        "imbalance": "standard",
+        "test_samples": 4050,
+        "training_seconds": 4405.256489339003,
+        "inference_median_ms": 6.21605800006364,
+        "checkpoint_mib": 90.26378917694092,
+        "test_accuracy": 0.9883950617283951,
+        "balanced_accuracy": 0.9876666666666667,
+        "macro_precision": 0.988299525505799,
+        "macro_recall": 0.9876666666666667,
+        "macro_f1": 0.9879704508757567,
+        "weighted_f1": 0.9883940443548919
+      }
+    },
+    "E1": {
+      "architecture": "resnet50",
+      "dataset": "Egyptian Sentinel-2 RGB",
+      "image_size": 224,
+      "input_channels": 3,
+      "class_names": [
+        "AgriculturalLand",
+        "BuiltUp",
+        "Desert",
+        "WaterBodies"
+      ],
+      "class_to_idx": {
+        "AgriculturalLand": 0,
+        "BuiltUp": 1,
+        "Desert": 2,
+        "WaterBodies": 3
+      },
+      "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "training_config": {
+        "architecture": "resnet50",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "treatment": "standard",
+        "parent": null,
+        "epochs": 15,
+        "patience": 5,
+        "lr": 0.0001,
+        "seed": 42,
+        "loader_seed": 42,
+        "selection": "macro_f1",
+        "file": "egypt_resnet50_imagenet.pth",
+        "monitor_gradients": false,
+        "use_amp": true,
+        "use_scheduler": true,
+        "weight_decay": 0.0001,
+        "frozen_eval": true,
+        "experiment": "E1",
+        "image_size": 224,
+        "batch_size": 32,
+        "initialization": "ImageNet"
+      },
+      "initialization": "ImageNet",
+      "validation_metrics": {
+        "loss": 0.018173738867924286,
+        "accuracy": 0.9974337040205303,
+        "macro_f1": 0.9939606223729813
+      },
+      "parent_sha256": null,
+      "split_id": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae",
+      "best_epoch": 11,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/E1/egypt_resnet50_imagenet.pth",
+      "sha256": "d47d39e3e1e1d8bf9abf62aeeece6fbf06c2e4a34e824fa1f848c64d98e4fd3a",
+      "size_bytes": 94387507,
+      "provenance": "trained_in_current_run",
+      "test_metrics": {
+        "experiment": "E1",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "architecture": "resnet50",
+        "initialization": "ImageNet",
+        "weight_provenance": "trained_in_current_run",
+        "input_channels": 3,
+        "classes": 4,
+        "imbalance": "standard",
+        "test_samples": 1145,
+        "training_seconds": 344.07448784100006,
+        "inference_median_ms": 6.159354999908828,
+        "checkpoint_mib": 90.01494121551514,
+        "test_accuracy": 0.9973799126637555,
+        "balanced_accuracy": 0.99375,
+        "macro_precision": 0.9932432432432432,
+        "macro_recall": 0.99375,
+        "macro_f1": 0.9934107855037281,
+        "weighted_f1": 0.9973812756361863
+      }
+    },
+    "E2": {
+      "architecture": "resnet50",
+      "dataset": "Egyptian Sentinel-2 RGB",
+      "image_size": 224,
+      "input_channels": 3,
+      "class_names": [
+        "AgriculturalLand",
+        "BuiltUp",
+        "Desert",
+        "WaterBodies"
+      ],
+      "class_to_idx": {
+        "AgriculturalLand": 0,
+        "BuiltUp": 1,
+        "Desert": 2,
+        "WaterBodies": 3
+      },
+      "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "training_config": {
+        "architecture": "resnet50",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "treatment": "standard",
+        "parent": "U1",
+        "epochs": 15,
+        "patience": 5,
+        "lr": 0.0001,
+        "seed": 42,
+        "loader_seed": 42,
+        "selection": "macro_f1",
+        "file": "egypt_resnet50_eurosat_finetuned.pth",
+        "monitor_gradients": false,
+        "use_amp": true,
+        "use_scheduler": true,
+        "weight_decay": 0.0001,
+        "frozen_eval": true,
+        "experiment": "E2",
+        "image_size": 224,
+        "batch_size": 32,
+        "parent_sha256": "a4e48b440f5896f1ce97f4d5a0b2339bd8001173c1cf0931057ea1b0697ee4ec",
+        "initialization": "EuroSAT U1"
+      },
+      "initialization": "EuroSAT U1",
+      "validation_metrics": {
+        "loss": 0.012453061581881664,
+        "accuracy": 0.9957228400342173,
+        "macro_f1": 0.9877910578104532
+      },
+      "parent_sha256": "a4e48b440f5896f1ce97f4d5a0b2339bd8001173c1cf0931057ea1b0697ee4ec",
+      "split_id": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae",
+      "best_epoch": 2,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/E2/egypt_resnet50_eurosat_finetuned.pth",
+      "sha256": "391ad2d3ea81f2037249e64625ac2cfce23461b9f38f64e64663409504add8ed",
+      "size_bytes": 94388777,
+      "provenance": "trained_in_current_run",
+      "test_metrics": {
+        "experiment": "E2",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "architecture": "resnet50",
+        "initialization": "EuroSAT U1",
+        "weight_provenance": "trained_in_current_run",
+        "input_channels": 3,
+        "classes": 4,
+        "imbalance": "standard",
+        "test_samples": 1145,
+        "training_seconds": 161.6566779650002,
+        "inference_median_ms": 6.332384000415914,
+        "checkpoint_mib": 90.01615238189697,
+        "test_accuracy": 0.9956331877729258,
+        "balanced_accuracy": 0.9949934677118328,
+        "macro_precision": 0.974012474012474,
+        "macro_recall": 0.9949934677118328,
+        "macro_f1": 0.9840538627577737,
+        "weighted_f1": 0.9956765246704191
+      }
+    },
+    "E3": {
+      "architecture": "efficientnet_b0",
+      "dataset": "Egyptian Sentinel-2 RGB",
+      "image_size": 224,
+      "input_channels": 3,
+      "class_names": [
+        "AgriculturalLand",
+        "BuiltUp",
+        "Desert",
+        "WaterBodies"
+      ],
+      "class_to_idx": {
+        "AgriculturalLand": 0,
+        "BuiltUp": 1,
+        "Desert": 2,
+        "WaterBodies": 3
+      },
+      "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "training_config": {
+        "architecture": "efficientnet_b0",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "treatment": "standard",
+        "parent": null,
+        "epochs": 15,
+        "patience": 5,
+        "lr": 0.0001,
+        "seed": 42,
+        "loader_seed": 42,
+        "selection": "macro_f1",
+        "file": "egypt_efficientnet_imagenet.pth",
+        "monitor_gradients": false,
+        "use_amp": true,
+        "use_scheduler": true,
+        "weight_decay": 0.0001,
+        "frozen_eval": true,
+        "experiment": "E3",
+        "image_size": 224,
+        "batch_size": 32,
+        "initialization": "ImageNet"
+      },
+      "initialization": "ImageNet",
+      "validation_metrics": {
+        "loss": 0.01917013671277832,
+        "accuracy": 0.9940119760479041,
+        "macro_f1": 0.9840959281192989
+      },
+      "parent_sha256": null,
+      "split_id": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae",
+      "best_epoch": 11,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/E3/egypt_efficientnet_imagenet.pth",
+      "sha256": "55a0ca843b5e344b73da96b6b1e5d3a7ad64148a2e0e84a49e522d92abcffeef",
+      "size_bytes": 16347147,
+      "provenance": "trained_in_current_run",
+      "test_metrics": {
+        "experiment": "E3",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "architecture": "efficientnet_b0",
+        "initialization": "ImageNet",
+        "weight_provenance": "trained_in_current_run",
+        "input_channels": 3,
+        "classes": 4,
+        "imbalance": "standard",
+        "test_samples": 1145,
+        "training_seconds": 310.0183474240039,
+        "inference_median_ms": 8.571908500016434,
+        "checkpoint_mib": 15.58985424041748,
+        "test_accuracy": 0.9965065502183406,
+        "balanced_accuracy": 0.9932385633113516,
+        "macro_precision": 0.9910809778456837,
+        "macro_recall": 0.9932385633113516,
+        "macro_f1": 0.9921347127004808,
+        "weighted_f1": 0.9965168492237387
+      }
+    },
+    "E4": {
+      "architecture": "efficientnet_b0",
+      "dataset": "Egyptian Sentinel-2 RGB",
+      "image_size": 224,
+      "input_channels": 3,
+      "class_names": [
+        "AgriculturalLand",
+        "BuiltUp",
+        "Desert",
+        "WaterBodies"
+      ],
+      "class_to_idx": {
+        "AgriculturalLand": 0,
+        "BuiltUp": 1,
+        "Desert": 2,
+        "WaterBodies": 3
+      },
+      "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "training_config": {
+        "architecture": "efficientnet_b0",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "treatment": "standard",
+        "parent": "U2",
+        "epochs": 15,
+        "patience": 5,
+        "lr": 0.0001,
+        "seed": 42,
+        "loader_seed": 42,
+        "selection": "macro_f1",
+        "file": "egypt_efficientnet_eurosat_finetuned.pth",
+        "monitor_gradients": false,
+        "use_amp": true,
+        "use_scheduler": true,
+        "weight_decay": 0.0001,
+        "frozen_eval": true,
+        "experiment": "E4",
+        "image_size": 224,
+        "batch_size": 32,
+        "parent_sha256": "47d3a5917b7dd12333eeedf882f2b579289b20f076dfd88cd87e843bd5035919",
+        "initialization": "EuroSAT U2"
+      },
+      "initialization": "EuroSAT U2",
+      "validation_metrics": {
+        "loss": 0.05413241626597603,
+        "accuracy": 0.9923011120615911,
+        "macro_f1": 0.9836795079698865
+      },
+      "parent_sha256": "47d3a5917b7dd12333eeedf882f2b579289b20f076dfd88cd87e843bd5035919",
+      "split_id": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae",
+      "best_epoch": 1,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/E4/egypt_efficientnet_eurosat_finetuned.pth",
+      "sha256": "9733d1fbfa7e72626eb6e918a98ea6c23bb997ba642b993cc46ab7deb1d764be",
+      "size_bytes": 16348713,
+      "provenance": "trained_in_current_run",
+      "test_metrics": {
+        "experiment": "E4",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "architecture": "efficientnet_b0",
+        "initialization": "EuroSAT U2",
+        "weight_provenance": "trained_in_current_run",
+        "input_channels": 3,
+        "classes": 4,
+        "imbalance": "standard",
+        "test_samples": 1145,
+        "training_seconds": 120.29962018799961,
+        "inference_median_ms": 8.434132500042324,
+        "checkpoint_mib": 15.591347694396973,
+        "test_accuracy": 0.9877729257641922,
+        "balanced_accuracy": 0.9884041516320352,
+        "macro_precision": 0.9373053474738428,
+        "macro_recall": 0.9884041516320352,
+        "macro_f1": 0.9607298055993547,
+        "weighted_f1": 0.9880268966114946
+      }
+    },
+    "E5_INET": {
+      "architecture": "resnet50",
+      "dataset": "Egyptian Sentinel-2 RGB",
+      "image_size": 224,
+      "input_channels": 3,
+      "class_names": [
+        "AgriculturalLand",
+        "BuiltUp",
+        "Desert",
+        "WaterBodies"
+      ],
+      "class_to_idx": {
+        "AgriculturalLand": 0,
+        "BuiltUp": 1,
+        "Desert": 2,
+        "WaterBodies": 3
+      },
+      "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "training_config": {
+        "architecture": "resnet50",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "treatment": "weighted",
+        "parent": null,
+        "epochs": 15,
+        "patience": 5,
+        "lr": 0.0001,
+        "seed": 42,
+        "loader_seed": 42,
+        "selection": "macro_f1",
+        "file": "egypt_resnet50_imagenet_weighted.pth",
+        "monitor_gradients": false,
+        "use_amp": true,
+        "use_scheduler": true,
+        "weight_decay": 0.0001,
+        "frozen_eval": true,
+        "experiment": "E5_INET",
+        "image_size": 224,
+        "batch_size": 32,
+        "initialization": "ImageNet"
+      },
+      "initialization": "ImageNet",
+      "validation_metrics": {
+        "loss": 0.016833439557868875,
+        "accuracy": 0.9965782720273738,
+        "macro_f1": 0.9931188762737677
+      },
+      "parent_sha256": null,
+      "split_id": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae",
+      "best_epoch": 6,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/E5_INET/egypt_resnet50_imagenet_weighted.pth",
+      "sha256": "47dacf9523bde1973ffb38c63f8bcb1e6f8c2722f66b074aed32927d9eb77409",
+      "size_bytes": 94389545,
+      "provenance": "trained_in_current_run",
+      "test_metrics": {
+        "experiment": "E5_INET",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "architecture": "resnet50",
+        "initialization": "ImageNet",
+        "weight_provenance": "trained_in_current_run",
+        "input_channels": 3,
+        "classes": 4,
+        "imbalance": "weighted",
+        "test_samples": 1145,
+        "training_seconds": 255.53781746000004,
+        "inference_median_ms": 6.196818500484369,
+        "checkpoint_mib": 90.01688480377197,
+        "test_accuracy": 0.994759825327511,
+        "balanced_accuracy": 0.994713512504666,
+        "macro_precision": 0.9789380530973452,
+        "macro_recall": 0.994713512504666,
+        "macro_f1": 0.98657984302242,
+        "weighted_f1": 0.9948068755182868
+      }
+    },
+    "E5_EURO": {
+      "architecture": "resnet50",
+      "dataset": "Egyptian Sentinel-2 RGB",
+      "image_size": 224,
+      "input_channels": 3,
+      "class_names": [
+        "AgriculturalLand",
+        "BuiltUp",
+        "Desert",
+        "WaterBodies"
+      ],
+      "class_to_idx": {
+        "AgriculturalLand": 0,
+        "BuiltUp": 1,
+        "Desert": 2,
+        "WaterBodies": 3
+      },
+      "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "training_config": {
+        "architecture": "resnet50",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "treatment": "weighted",
+        "parent": "U1",
+        "epochs": 15,
+        "patience": 5,
+        "lr": 0.0001,
+        "seed": 42,
+        "loader_seed": 42,
+        "selection": "macro_f1",
+        "file": "egypt_resnet50_eurosat_weighted.pth",
+        "monitor_gradients": false,
+        "use_amp": true,
+        "use_scheduler": true,
+        "weight_decay": 0.0001,
+        "frozen_eval": true,
+        "experiment": "E5_EURO",
+        "image_size": 224,
+        "batch_size": 32,
+        "parent_sha256": "a4e48b440f5896f1ce97f4d5a0b2339bd8001173c1cf0931057ea1b0697ee4ec",
+        "initialization": "EuroSAT U1"
+      },
+      "initialization": "EuroSAT U1",
+      "validation_metrics": {
+        "loss": 0.01094275861030478,
+        "accuracy": 0.998289136013687,
+        "macro_f1": 0.993859551132734
+      },
+      "parent_sha256": "a4e48b440f5896f1ce97f4d5a0b2339bd8001173c1cf0931057ea1b0697ee4ec",
+      "split_id": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae",
+      "best_epoch": 2,
+      "path": "/content/drive/MyDrive/Graduation_Project/Sentinel2_V2/runs/v2_001/E5_EURO/egypt_resnet50_eurosat_weighted.pth",
+      "sha256": "04597aecda72a6cecf1ef0cf2ea6d2339d1e044eb6797cb0d392d0a5957dfb4a",
+      "size_bytes": 94388451,
+      "provenance": "trained_in_current_run",
+      "test_metrics": {
+        "experiment": "E5_EURO",
+        "dataset": "Egyptian Sentinel-2 RGB",
+        "architecture": "resnet50",
+        "initialization": "EuroSAT U1",
+        "weight_provenance": "trained_in_current_run",
+        "input_channels": 3,
+        "classes": 4,
+        "imbalance": "weighted",
+        "test_samples": 1145,
+        "training_seconds": 170.6945953580007,
+        "inference_median_ms": 8.295336499941186,
+        "checkpoint_mib": 90.01584148406982,
+        "test_accuracy": 0.9903930131004367,
+        "balanced_accuracy": 0.9912788768611837,
+        "macro_precision": 0.9436349971022893,
+        "macro_recall": 0.9912788768611837,
+        "macro_f1": 0.9653339778150575,
+        "weighted_f1": 0.9906254328473716
+      }
+    }
+  },
+  "split_ids": {
+    "eurosat": "a7e69abbca175e88ac74acf6674c87d2b3394b3882e9a7b7f7502719c0195bcc",
+    "egypt": "94b511c20a258a8d3d17ce0a2898ad506724a5e4f656da8011eadfdd253a14ae"
+  },
+  "egypt_archive_sha256": "18de2bf48dee1d60d589ac69ededb9190279f119e35748eb9423cf22ac329aa3",
+  "deployment_smoke_tests": {
+    "U1": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "validation_sample_id": "HerbaceousVegetation/HerbaceousVegetation_302"
+    },
+    "U2": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "validation_sample_id": "HerbaceousVegetation/HerbaceousVegetation_302"
+    },
+    "U3": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        13,
+        224,
+        224
+      ],
+      "validation_sample_id": "HerbaceousVegetation/HerbaceousVegetation_302"
+    },
+    "E1": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "validation_sample_id": "S2A_36RTT_20210615_0_L2A_r00128_c00128"
+    },
+    "E2": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "validation_sample_id": "S2A_36RTT_20210615_0_L2A_r00128_c00128"
+    },
+    "E3": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "validation_sample_id": "S2A_36RTT_20210615_0_L2A_r00128_c00128"
+    },
+    "E4": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "validation_sample_id": "S2A_36RTT_20210615_0_L2A_r00128_c00128"
+    },
+    "E5_INET": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "validation_sample_id": "S2A_36RTT_20210615_0_L2A_r00128_c00128"
+    },
+    "E5_EURO": {
+      "status": "passed",
+      "preprocessing_parity": true,
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "validation_sample_id": "S2A_36RTT_20210615_0_L2A_r00128_c00128"
+    }
+  }
+}

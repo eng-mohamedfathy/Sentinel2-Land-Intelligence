@@ -1,0 +1,6 @@
+comparison,reference,variant,delta_test_macro_f1_pp,delta_AgriculturalLand_recall_pp,delta_BuiltUp_recall_pp,delta_WaterBodies_recall_pp
+ResNet50 initialization,E1,E2,-0.9356922745954344,0.0,0.0,0.8333333333333304
+EfficientNet-B0 initialization,E3,E4,-3.140490710112609,-0.9259259259259189,0.0,0.0
+Weighted ResNet50 initialization,E5_INET,E5_EURO,-2.124586520736249,-0.92592592592593,0.0,0.0
+ImageNet ResNet50 weighted loss,E1,E5_INET,-0.6830942481308111,0.0,0.0,0.8333333333333304
+EuroSAT ResNet50 weighted loss,E2,E5_EURO,-1.8719884942716258,-0.92592592592593,0.0,0.0

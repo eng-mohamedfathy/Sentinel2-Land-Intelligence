@@ -1,0 +1,20 @@
+{
+  "experiment": "E5_INET",
+  "dataset": "Egyptian Sentinel-2 RGB",
+  "architecture": "resnet50",
+  "initialization": "ImageNet",
+  "weight_provenance": "trained_in_current_run",
+  "input_channels": 3,
+  "classes": 4,
+  "imbalance": "weighted",
+  "test_samples": 1145,
+  "training_seconds": 255.53781746000004,
+  "inference_median_ms": 6.196818500484369,
+  "checkpoint_mib": 90.01688480377197,
+  "test_accuracy": 0.994759825327511,
+  "balanced_accuracy": 0.994713512504666,
+  "macro_precision": 0.9789380530973452,
+  "macro_recall": 0.994713512504666,
+  "macro_f1": 0.98657984302242,
+  "weighted_f1": 0.9948068755182868
+}

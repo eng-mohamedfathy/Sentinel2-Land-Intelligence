@@ -1,0 +1,20 @@
+{
+  "experiment": "U3",
+  "dataset": "EuroSAT Multispectral",
+  "architecture": "resnet50_multispectral",
+  "initialization": "ImageNet",
+  "weight_provenance": "trained_in_current_run",
+  "input_channels": 13,
+  "classes": 10,
+  "imbalance": "standard",
+  "test_samples": 4050,
+  "training_seconds": 4405.256489339003,
+  "inference_median_ms": 6.21605800006364,
+  "checkpoint_mib": 90.26378917694092,
+  "test_accuracy": 0.9883950617283951,
+  "balanced_accuracy": 0.9876666666666667,
+  "macro_precision": 0.988299525505799,
+  "macro_recall": 0.9876666666666667,
+  "macro_f1": 0.9879704508757567,
+  "weighted_f1": 0.9883940443548919
+}
